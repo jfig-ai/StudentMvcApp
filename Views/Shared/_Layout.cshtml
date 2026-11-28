@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Student MVC App</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navigation container" aria-label="Main navigation">
+            <a class="brand" asp-controller="Home" asp-action="Index">Student MVC App</a>
+            <div class="nav-links">
+                <a asp-controller="Home" asp-action="Index">Home</a>
+                <a asp-controller="Home" asp-action="Stud1">Stud1</a>
+                <a asp-controller="Home" asp-action="Stud2">Stud2</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container page-content">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">A simple ASP.NET Core MVC collaboration project.</div>
+    </footer>
+</body>
+</html>
